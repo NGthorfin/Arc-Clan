@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ARC Clan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Orbitron',sans-serif;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+/* stars background */
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* header */
+
+header{
+text-align:center;
+padding:120px 20px;
+animation:fadeDown 1.5s ease;
+}
+
+header h1{
+font-size:75px;
+letter-spacing:10px;
+animation:glow 3s infinite alternate;
+}
+
+header p{
+opacity:0.7;
+margin-top:10px;
+}
+
+/* nav */
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+border-top:1px solid #222;
+border-bottom:1px solid #222;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+letter-spacing:2px;
+position:relative;
+padding:10px 15px;
+transition:0.3s;
+}
+
+nav a:hover{
+transform:scale(1.15);
+}
+
+nav a::after{
+content:'';
+position:absolute;
+bottom:0;
+left:0;
+width:0%;
+height:2px;
+background:white;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* social */
+
+.social{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.social a{
+text-decoration:none;
+color:white;
+border:1px solid #333;
+padding:12px 25px;
+transition:0.3s;
+}
+
+.social a:hover{
+border:1px solid white;
+box-shadow:0 0 15px white;
+transform:scale(1.1);
+}
+
+/* sections */
+
+section{
+max-width:1100px;
+margin:auto;
+padding:100px 20px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h2{
+margin-bottom:40px;
+font-size:32px;
+border-left:3px solid white;
+padding-left:15px;
+}
+
+/* cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#050505;
+border:1px solid #222;
+padding:25px;
+text-align:center;
+transition:0.4s;
+}
+
+.card:hover{
+border:1px solid white;
+transform:scale(1.08);
+box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+/* lists */
+
+.list{
+background:#050505;
+border:1px solid #222;
+padding:25px;
+margin-bottom:25px;
+transition:0.4s;
+}
+
+.list:hover{
+border:1px solid white;
+box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+/* footer */
+
+footer{
+text-align:center;
+padding:70px;
+border-top:1px solid #222;
+opacity:0.7;
+margin-top:60px;
+}
+
+/* animations */
+
+@keyframes glow{
+from{ text-shadow:0 0 10px white; }
+to{ text-shadow:0 0 35px white; }
+}
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="space"></canvas>
+
+<header>
+
+<h1>ARC CLAN</h1>
+<p>Competitive Clan.</p>
+
+<div class="social">
+
+<a href="https://discord.gg/arcclan" target="_blank">Discord</a>
+
+<a href="https://www.tiktok.com/@arc.clxn?_r=1&_t=ZG-94i1tAujN6v" target="_blank">TikTok</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#owner">Owner</a>
+<a href="#effectif">Effectif</a>
+<a href="#palmares">Palmarès</a>
+
+</nav>
+
+<section id="owner">
+
+<h2>Owner</h2>
+
+<div class="grid">
+
+<div class="card">Zeelix</div>
+<div class="card">Fear</div>
+<div class="card">Yoxx</div>
+
+</div>
+
+</section>
+
+<section id="effectif">
+
+<h2>Effectif ARC</h2>
+
+<div class="list">
+<h3>ARC Own</h3>
+ARC Zeelix<br>
+ARC Fear<br>
+ARC Yoxx
+</div>
+
+<div class="list">
+<h3>ARC Moderator</h3>
+Leader : ARC Predator<br><br>
+ARC Lenousch<br>
+ARC SwAxY<br>
+ARC VoXx
+</div>
+
+<div class="list">
+<h3>ARC Fighter's</h3>
+Leader : ARC Vaylen<br><br>
+ARC Scorpion<br>
+ARC Kyris<br>
+ARC Mémen<br>
+ARC Shadow<br>
+ARC Eroxx
+</div>
+
+<div class="list">
+<h3>ARC Console</h3>
+Leader : Pas de Lead<br><br>
+ARC Zshavsii<br>
+ARC Leyzox<br>
+ARC Nerion<br>
+ARC Zxrkk1ng<br>
+ARC N3gxn<br>
+ARC Riifain<br>
+ARC Krozen<br>
+ARC Lancxlot<br>
+ARC Vxie
+</div>
+
+<div class="list">
+<h3>ARC Creatif</h3>
+Leader : Pas de Lead<br><br>
+ARC W8mx<br>
+ARC Zvix<br>
+ARC XverX
+</div>
+
+<div class="list">
+<h3>ARC Streameur</h3>
+ARC Erixaa (TikTok 18.6k)
+</div>
+
+<div class="list">
+<h3>ARC Monteur</h3>
+Leader : ARC Fr1tz<br><br>
+ARC Maxime<br>
+ARC Noyox<br>
+ARC Arthur
+</div>
+
+<div class="list">
+<h3>Graphiste ARC</h3>
+Leader : ARC Kvrma / ARC Naly<br><br>
+ARC Zeecow
+</div>
+
+</section>
+
+<section id="palmares">
+
+<h2>Palmarès ARC</h2>
+
+<div class="list">
+
+Win : 7<br><br>
+
+ARC 5-0 224 (FAKE SCORE)<br>
+ARC 5-3 Owep (WIN 5€)<br>
+ARC 5-0 Aexra (console, Real)<br>
+ARC 5-0 Aexra (console, BF)<br>
+ARC 5-0 K7R (pc, BF)<br>
+ARC 5-3 Aexra (pc, Réalistic)<br>
+ARC 2-1 K1gnz (pc, BF)<br><br>
+
+World : 0
+
+</div>
+
+</section>
+
+<footer>
+
+Effectif modifié le 14/03/2026 • ARC Clan
+
+<br><br>
+
+SiteWeb By Coco
+
+</footer>
+
+<script>
+
+/* apparition sections */
+
+const sections=document.querySelectorAll("section");
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+sections.forEach(section=>{
+observer.observe(section);
+});
+
+/* stars */
+
+const canvas=document.getElementById("space");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let stars=[];
+
+for(let i=0;i<250;i++){
+stars.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:Math.random()*2,
+speed:Math.random()*0.4
+});
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+stars.forEach(s=>{
+
+ctx.fillStyle="white";
+ctx.fillRect(s.x,s.y,s.size,s.size);
+
+s.y+=s.speed;
+
+if(s.y>canvas.height){
+s.y=0;
+}
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
